@@ -1,0 +1,76 @@
+{
+  "args": {
+    "dataset": "QM9_C3",
+    "max_nodes": 9,
+    "min_nodes": 4,
+    "model": "mpqgnn",
+    "mp_j": 3,
+    "mp_rounds": 2,
+    "epochs": 300,
+    "lr": 0.001,
+    "seed": 46,
+    "device": "cpu",
+    "n_layers": 2,
+    "qb_per_node": 1,
+    "mlp_hidden_dim": 32,
+    "quantum_shots": 2000,
+    "gin_hidden": 32,
+    "train_frac": 0.7,
+    "val_frac": 0.1,
+    "features": "onehot",
+    "train_sampling": "exact",
+    "batch_accum": 100000,
+    "init_u3": 1,
+    "lr_decay": 1.0,
+    "select_by": "auc",
+    "out_dir": "results/qm9_c3_mpqgnn_j3_s46"
+  },
+  "dataset_info": {
+    "dataset": "QM9_C3",
+    "rule": "chordless 3-cycle",
+    "max_nodes": 9,
+    "min_nodes": 4,
+    "n_graphs": 1000,
+    "class_counts": {
+      "0": 500,
+      "1": 500
+    },
+    "majority_baseline": 0.5,
+    "size_matched_pairs_available": 35809,
+    "balance_seed": 0,
+    "n_with_motif": 500,
+    "node_features": "constant 1",
+    "nodes_min": 7,
+    "nodes_max": 9,
+    "nodes_mean": 8.838
+  },
+  "splits": {
+    "train": {
+      "n": 700,
+      "class_counts": {
+        "0": 350,
+        "1": 350
+      },
+      "majority_baseline": 0.5,
+      "n_with_motif": 350
+    },
+    "test": {
+      "n": 200,
+      "class_counts": {
+        "0": 100,
+        "1": 100
+      },
+      "majority_baseline": 0.5,
+      "n_with_motif": 100
+    },
+    "val": {
+      "n": 100,
+      "class_counts": {
+        "0": 50,
+        "1": 50
+      },
+      "majority_baseline": 0.5,
+      "n_with_motif": 50
+    }
+  }
+}
